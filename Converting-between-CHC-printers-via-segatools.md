@@ -29,4 +29,4 @@ path=DEVICE\rfid
 
 and launch Sega835Cmd with
 
-`SEGA835Cmd.exe printerwatch --size Stretch --rfid-dir DEVICE\rfid --holo-dir DEVICE\card --continue-on-fail DEVICE\card C:\path\to\rom\hw\printer\sRGB_IEC61966-2-1_black_scaled.icc C:\path\to\rom\hw\printer\CHC-C330-01.icc C:\path\to\rom\hw\printer\mtf140.txt`
+`SEGA835Cmd.exe printerwatch -m CHC330 --size Stretch --rfid-dir DEVICE\rfid --holo-dir DEVICE\card --continue-on-fail DEVICE\card C:\path\to\rom\hw\printer\sRGB_IEC61966-2-1_black_scaled.icc C:\path\to\rom\hw\printer\CHC-C330-01.icc C:\path\to\rom\hw\printer\mtf140.txt`
